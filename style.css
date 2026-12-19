@@ -40,7 +40,7 @@ nav .me{font-weight:800;text-decoration:none;display:flex;align-items:center;gap
 nav .me img{width:28px;height:28px;border-radius:7px;box-shadow:0 0 0 1px var(--hero-line)}
 nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;align-items:center}
 nav ul a{text-decoration:none;color:var(--hero-soft)} nav ul a:hover{color:var(--hero-ink)}
-.theme{font:500 13px var(--f-mono);background:transparent;border:1px solid var(--hero-line);color:var(--hero-soft);padding:4px 10px;border-radius:999px;cursor:pointer}
+.theme{font:500 13px var(--f-mono);background:transparent;border:1px solid var(--hero-line);color:var(--hero-soft);padding:4px 10px;border-radius:999px;cursor:pointer;white-space:nowrap}
 
 .hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start;padding-block:clamp(28px,6vw,72px) clamp(40px,6vw,80px)}
 .intro h1{font:500 clamp(30px,3.5vw,54px)/1.12 var(--f-display);letter-spacing:-.02em;margin:0;color:var(--hero-soft);text-wrap:balance}
@@ -127,6 +127,7 @@ section.block{padding-block:clamp(48px,7vw,96px) 0}
 .jobs{display:grid}
 .job{display:grid;grid-template-columns:220px minmax(0,1fr);gap:8px 40px;padding:24px 0;border-bottom:1px solid var(--line)}
 .job:last-child{border-bottom:0}
+.jobs.compact .job{padding:14px 0}
 .job .when{font:400 13px var(--f-mono);color:var(--muted);padding-top:4px}
 .job h3{font:700 20px var(--f-display);margin:0}
 .job .org{color:var(--muted);font-size:15px;margin:2px 0 10px}
@@ -147,6 +148,7 @@ section.block{padding-block:clamp(48px,7vw,96px) 0}
   .card.feature .film{aspect-ratio:16/9}
 }
 @media (max-width:720px){
+  nav ul{gap:8px 14px;flex-wrap:wrap}
   .cards{grid-template-columns:1fr}
   .title{flex-wrap:wrap}
   .title .lead{display:none}

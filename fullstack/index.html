@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="../style.css?v=7">
+<link rel="stylesheet" href="../style.css?v=8">
 </head>
 <body>
 <div class="top">
@@ -19,6 +19,7 @@
       <ul>
         <li><a href="#work">Work</a></li>
         <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
         <li><a href="#contact">Contact</a></li>
         <li><button class="theme" id="theme" type="button" aria-label="Toggle colour theme">◐ theme</button></li>
       </ul>
@@ -35,8 +36,8 @@
         </div>
         <div class="facts">
           <span>React · TypeScript · Python/FastAPI · .NET 6 · Postgres · Azure · GitHub Actions</span>
-          <span>MSc Computer Science, BTH</span>
-          <span>English · Swedish (learning)</span>
+          <span>MSc Computer Science, BTH, 2022–2024</span>
+          <span>English · Swedish (beginner)</span>
         </div>
       </header>
 
@@ -68,7 +69,7 @@
           <span class="sys">Bolagsvakt ↗</span>
           <span class="what">Swedish companies tracked for risk changes</span>
           <span class="val">982,666</span>
-          <span class="meta" id="m-bol">SCD2 history · weekly</span>
+          <span class="meta" id="m-bol">change history from Bolagsverket files</span>
         </a>
         <div class="note" id="live-err" hidden>Live readings could not load right now. Each row still links to its running app.</div>
       </aside>
@@ -78,7 +79,7 @@
 
 <main class="wrap">
   <section class="block" id="work" aria-labelledby="work-h">
-    <div class="head"><h2 id="work-h">Selected work</h2><small>hover or tap a film to play · sound is optional</small></div>
+    <div class="head"><h2 id="work-h">Selected work</h2><small>hover or tap a film to play</small></div>
     <div class="cards" id="idx"></div>
   </section>
 
@@ -89,21 +90,69 @@
         <div class="when">Feb 2025 – now</div>
         <div><h3>Machine Learning Engineer &amp; Developer</h3><div class="org">Beta Bridge Ventures AB · Stockholm</div>
           <ul>
-            <li>Designed and shipped REST APIs in FastAPI and .NET 6 that serve React/TypeScript front ends, with validation, authentication and error handling.</li>
-            <li>Built and maintained full-stack features on EcoPRISM, an ESG analytics platform: back ends, React components, Azure Functions and Blob Storage.</li>
-            <li>Python document-ingestion microservice for PDF, Word, Excel and HTML with OCR fallback; <b>about 140 documents</b> indexed.</li>
-            <li>Integrated an LLM knowledge assistant through tool-calling endpoints; typical response time from <b>about 4 s to under 2 s</b>.</li>
+            <li>Built an IT support assistant for a client together with our CTO, who designed the architecture: a Microsoft Teams app and a React/TypeScript web app in <b>three languages</b>, on a FastAPI back end with Azure OpenAI.</li>
+            <li>Replaced a slow agentic search loop with search first, then answer. Most answers now take <b>one LLM call</b>.</li>
+            <li>Added access rules per article that apply before the search and fail closed. CI runs ruff, mypy, pytest and pip-audit, and it deploys to Azure App Service and Static Web Apps.</li>
+            <li>Built and maintained features for EcoPRISM, an ESG analytics platform from our sister company: FastAPI and .NET 6 back ends, React components, Azure Functions and Blob Storage.</li>
+            <li>Designed and shipped REST APIs in FastAPI and .NET 6 that serve ML models to React/TypeScript front ends.</li>
           </ul></div>
       </div>
       <div class="job">
         <div class="when">Jun 2024 – Jan 2025</div>
         <div><h3>Summer Internship, R&amp;D</h3><div class="org">Ericsson AB · Lund</div>
-          <ul><li>Rewrote a ~1,900-line Tcl/Tk FPGA build script as a Python library that later projects reused.</li><li>Built a real-time frequency-domain visualiser and a Streamlit app that automated Excel reporting.</li></ul></div>
+          <ul>
+            <li>Rewrote a ~1,900-line Tcl/Tk FPGA build script as a Python library that runs the build flow end to end. Later projects reused it as their base.</li>
+            <li>Built a real-time frequency-domain visualiser and a Streamlit app that automated Excel data handling.</li>
+          </ul></div>
       </div>
       <div class="job">
         <div class="when">Jan – Jun 2024</div>
         <div><h3>Master Thesis Intern</h3><div class="org">Ericsson AB, Microwave Test · Göteborg</div>
-          <ul><li>Time-series and deep-learning models predicting Trouble Reports for the MINILINK 66 portfolio, from JIRA data.</li></ul></div>
+          <ul><li>Built Python tooling on the JIRA API to extract and report on Trouble Reports, and analysed them across the MINILINK 66 portfolio to find trends for the test team.</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="skills" aria-labelledby="skills-h">
+    <div class="head"><h2 id="skills-h">Skills</h2></div>
+    <div class="jobs compact">
+      <div class="job">
+        <div class="when">Front end</div>
+        <div>React, TypeScript, JavaScript, HTML/CSS</div>
+      </div>
+      <div class="job">
+        <div class="when">Backend</div>
+        <div>Python, FastAPI, C#, .NET 6, REST APIs, PostgreSQL</div>
+      </div>
+      <div class="job">
+        <div class="when">Cloud and DevOps</div>
+        <div>Azure (Functions, Blob Storage, Entra ID, Cognitive Search), Azure DevOps, Vercel, Supabase, Docker, GitHub Actions, Git, Linux</div>
+      </div>
+      <div class="job">
+        <div class="when">Data</div>
+        <div>Databricks (Spark, Delta Lake, Lakeflow, Unity Catalog), dbt, DuckDB, PostgreSQL, SQL</div>
+      </div>
+      <div class="job">
+        <div class="when">AI</div>
+        <div>Azure OpenAI, Claude API, MCP servers, scikit-learn, pandas</div>
+      </div>
+      <div class="job">
+        <div class="when">Languages</div>
+        <div>English, Swedish (beginner, self-study)</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="education" aria-labelledby="edu-h">
+    <div class="head"><h2 id="edu-h">Education</h2></div>
+    <div class="jobs">
+      <div class="job">
+        <div class="when">2022 – 2024</div>
+        <div><h3>MSc Computer Science</h3><div class="org">Blekinge Institute of Technology (BTH)</div></div>
+      </div>
+      <div class="job">
+        <div class="when">2018 – 2022</div>
+        <div><h3>B.Tech Computer Science &amp; Engineering (dual degree)</h3><div class="org">JNTU, India and Blekinge Institute of Technology, Sweden</div></div>
       </div>
     </div>
   </section>
@@ -123,15 +172,16 @@
 <script>
 const GH = "https://github.com/AvanGogineni-Projects/";
 const P = [
- {n:"Bolagsvakt",k:"multi-tenant · search 370 ms → 3 ms",v:"bolagsvakt",d:"A multi-tenant FastAPI and Postgres (Supabase) app with row-level security on its own database role and a React/TypeScript front end on Vercel. A weekly job publishes 1M rows in one transaction, and search went from 370 ms to 3 ms. Behind it: SCD2 history for 982,666 Swedish companies.",t:["React","TypeScript","FastAPI","Postgres","Supabase","Vercel"],a:"https://bolagsvakt.vercel.app",s:GH+"Bolagsvakt"},
- {n:"Busskoll",k:"live API inside a 30k-call quota",v:"busskoll",d:"A live FastAPI service on Vercel over SL's realtime feed, kept inside a 30k-calls/month quota with throttling and a 90 s CDN cache, and a React/TypeScript live map. Its model beats SL's own arrival predictions; the board at the top shows the current score.",t:["React","TypeScript","FastAPI","Vercel","GTFS-RT"],a:"https://busskoll-pearl.vercel.app",s:GH+"Busskoll"},
- {n:"Elvarsel",k:"ruff + pytest in CI · daily job",v:"elvarsel",d:"A FastAPI service, React/TypeScript dashboard and Postgres for 12 Nordic price zones, with lint and tests in CI on every pull request and a scheduled GitHub Action that ingests, retrains and forecasts daily.",t:["React","TypeScript","FastAPI","Postgres","GitHub Actions","pytest"],a:"https://elvarsel.vercel.app",s:GH+"Elvarsel"},
- {n:"Tenderlens",k:"read-only API · CDN-cached",v:"tenderlens",d:"A read-only FastAPI on a SELECT-only Postgres role, CDN-cached, behind a React/TypeScript site refreshed daily from a Databricks pipeline over 2.4M EU tender notices.",t:["React","TypeScript","FastAPI","Postgres","Databricks"],a:"https://tenderlens-eosin.vercel.app",s:GH+"Tenderlens"},
- {n:"Platsjakt",k:"LLM-assisted app · ~$5/month",v:"platsjakt",d:"A job-application co-pilot: it ranks roles from the Arbetsförmedlingen API, drafts tailored resumes as verified PDFs, and keeps a human review step before anything is sent.",t:["Python","Claude API","LaTeX","SMTP"],a:"https://platsjakt.vercel.app",s:null},
- {n:"Signaljakt",k:"same pipeline, second product",v:"signaljakt",d:"Platsjakt's pipeline reused for a second product: it flags job ads that signal an ERP change, ranks the companies as leads and quotes each ad as evidence. Companies and people in the film are placeholders.",t:["Python","Claude API","Postgres"],a:null,s:null},
- {n:"Support-assistant integration",k:"client project · NDA",f:["React UI","*FastAPI / .NET","agent tools","ticket system"],d:"Tool-calling endpoints that connect a client's knowledge assistant to the product, including ticket creation, with tracing, guardrails and cost limits on every request. Shown at architecture level only.",t:["FastAPI",".NET 6","Azure OpenAI","LangGraph"],a:null,s:null}
+ {n:"Bolagsvakt",k:"multi-tenant · search 370 ms → 3 ms",v:"bolagsvakt",d:"Warns you when a Swedish customer or supplier is heading for trouble. Each customer sees only their own watchlists, enforced by both the API and Postgres row-level security. About 1M rows are published in one transaction, and search went from 370 ms to 3 ms.",t:["React","TypeScript","FastAPI","Postgres","Supabase","Vercel"],a:"https://bolagsvakt.vercel.app",s:GH+"Bolagsvakt"},
+ {n:"IT support assistant",k:"client project",f:["Teams + React","*FastAPI","search + one LLM call","answer · follow-up · ticket draft"],d:"Answers a client's staff from their own helpdesk articles, in Teams and on the web, with Microsoft sign-in. If the articles have no answer it drafts a ticket. Built with our CTO, who designed the architecture.",t:["React","TypeScript","FastAPI","Azure OpenAI","Azure App Service"],a:null,s:null,m:"client work, code not public"},
+ {n:"Busskoll",k:"live API inside a 30k-call quota",v:"busskoll",d:"A live map of Stockholm buses with better arrival times than SL's own. The FastAPI service stays inside SL's limit of 30k calls a month by refreshing at most every 90 seconds and caching on the CDN. The board at the top shows its current score.",t:["React","TypeScript","FastAPI","Vercel","GTFS-RT"],a:"https://busskoll-pearl.vercel.app",s:GH+"Busskoll"},
+ {n:"Elvarsel",k:"ruff + pytest in CI · daily job",v:"elvarsel",d:"Next-day electricity prices for 12 Nordic price zones: a FastAPI service, a React/TypeScript dashboard and Postgres. Every pull request is linted and tested, and a scheduled GitHub Action fetches data, retrains and forecasts each day.",t:["React","TypeScript","FastAPI","Postgres","GitHub Actions","pytest"],a:"https://elvarsel.vercel.app",s:GH+"Elvarsel"},
+ {n:"Tenderlens",k:"read-only API · CDN-cached",v:"tenderlens",d:"Shows who buys what from whom in EU public procurement. A React/TypeScript site on a FastAPI service that can only read from Postgres, updated daily from a Databricks pipeline over 2.4M tender notices.",t:["React","TypeScript","FastAPI","Postgres","Databricks"],a:"https://tenderlens-eosin.vercel.app",s:GH+"Tenderlens"},
+ {n:"Platsjakt",k:"LLM-assisted app · ~$5/month",v:"platsjakt",d:"A multi-user job-search co-pilot. It ranks Swedish job ads, checks if you are eligible and tailors a truthful CV as a PDF. The browser never holds secrets: serverless functions check the session and start the jobs. You always submit yourself.",t:["React","TypeScript","Python","Supabase","Claude API"],a:"https://platsjakt.vercel.app",s:null},
+ {n:"Signaljakt",k:"same pipeline, second product",v:"signaljakt",d:"Platsjakt's pipeline reused for an ERP consultancy. It finds job ads and EU tenders that hint at an ERP change, ranks the companies as leads and quotes the ad behind each one. Companies and people in the film are placeholders.",t:["Python","Claude API","Postgres"],a:null,s:null,m:"private repo"},
+ {n:"elpris-forecast-mcp",k:"ML model as tools for Claude",f:["prices + weather","LightGBM","MLflow registry","*MCP server","Claude"],d:"A Python server that lets Claude call my electricity price model for Sweden's four price areas. Every answer includes the model version and its backtest accuracy. Training and serving share the same feature code, tested in CI.",t:["Python","MCP","MLflow","pytest"],a:null,s:null,m:"private repo"}
 ];
 </script>
-<script src="../app.js?v=2"></script>
+<script src="../app.js?v=3"></script>
 </body>
 </html>
