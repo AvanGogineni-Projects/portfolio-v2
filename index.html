@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="style.css?v=7">
+<link rel="stylesheet" href="style.css?v=8">
 </head>
 <body>
 <div class="top">
@@ -19,6 +19,7 @@
       <ul>
         <li><a href="#work">Work</a></li>
         <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
         <li><a href="#contact">Contact</a></li>
         <li><button class="theme" id="theme" type="button" aria-label="Toggle colour theme">◐ theme</button></li>
       </ul>
@@ -34,9 +35,9 @@
           <a class="btn" href="https://github.com/AvanGogineni-Projects" target="_blank" rel="noopener">GitHub ↗</a>
         </div>
         <div class="facts">
-          <span>Python · FastAPI · .NET · Azure OpenAI · LangGraph · Databricks</span>
-          <span>MSc Computer Science, BTH</span>
-          <span>English · Swedish (learning)</span>
+          <span>Python · FastAPI · .NET · Azure OpenAI · Claude API · MCP · Databricks</span>
+          <span>MSc Computer Science, BTH, 2022–2024</span>
+          <span>English · Swedish (beginner)</span>
         </div>
       </header>
 
@@ -68,7 +69,7 @@
           <span class="sys">Bolagsvakt ↗</span>
           <span class="what">Swedish companies tracked for risk changes</span>
           <span class="val">982,666</span>
-          <span class="meta" id="m-bol">SCD2 history · weekly</span>
+          <span class="meta" id="m-bol">change history from Bolagsverket files</span>
         </a>
         <div class="note" id="live-err" hidden>Live readings could not load right now. Each row still links to its running app.</div>
       </aside>
@@ -78,7 +79,7 @@
 
 <main class="wrap">
   <section class="block" id="work" aria-labelledby="work-h">
-    <div class="head"><h2 id="work-h">Selected work</h2><small>hover or tap a film to play · sound is optional</small></div>
+    <div class="head"><h2 id="work-h">Selected work</h2><small>hover or tap a film to play</small></div>
     <div class="cards" id="idx"></div>
   </section>
 
@@ -89,21 +90,64 @@
         <div class="when">Feb 2025 – now</div>
         <div><h3>Machine Learning Engineer &amp; Developer</h3><div class="org">Beta Bridge Ventures AB · Stockholm</div>
           <ul>
-            <li>Rebuilt a multi-agent LLM pipeline into one agentic RAG system (Azure OpenAI, LangGraph); typical response time from <b>about 4 s to under 2 s</b>.</li>
-            <li>Hybrid retrieval (HNSW + BM25 with RRF) across Azure AI Search, Pinecone and Vertex AI, tuned with recall@k.</li>
-            <li>Document ingestion for PDF, Word, Excel and HTML with OCR fallback; <b>about 140 documents</b> indexed.</li>
-            <li>FastAPI and .NET 6 APIs serving ML inference for EcoPRISM, an ESG analytics platform.</li>
+            <li>Built an IT support assistant for a client together with our CTO, who designed the architecture. It runs in Microsoft Teams and a React web app, and answers staff in Danish, Swedish and English from <b>about 300 helpdesk articles</b> (Azure OpenAI, FastAPI).</li>
+            <li>Replaced a slow agentic search loop with search first, then answer. Most answers now take <b>one LLM call</b>.</li>
+            <li>Built hybrid search (BM25 and embeddings) and a check in CI that scores it on 177 hand-labelled real questions: <b>recall@3 of 0.86</b>.</li>
+            <li>Added access rules per article. They apply before the search and fail closed, so guides meant only for support staff never reach other employees.</li>
+            <li>Built features for EcoPRISM, an ESG analytics platform from our sister company: FastAPI and .NET 6 APIs, React front ends, and RAG over scanned documents.</li>
           </ul></div>
       </div>
       <div class="job">
         <div class="when">Jun 2024 – Jan 2025</div>
         <div><h3>Summer Internship, R&amp;D</h3><div class="org">Ericsson AB · Lund</div>
-          <ul><li>Rewrote a ~1,900-line Tcl/Tk FPGA build script as a Python library that later projects reused.</li></ul></div>
+          <ul>
+            <li>Rewrote a ~1,900-line Tcl/Tk FPGA build script as a Python library that runs the build flow end to end. Later projects reused it as their base.</li>
+          </ul></div>
       </div>
       <div class="job">
         <div class="when">Jan – Jun 2024</div>
         <div><h3>Master Thesis Intern</h3><div class="org">Ericsson AB, Microwave Test · Göteborg</div>
-          <ul><li>Time-series and deep-learning models predicting Trouble Reports for the MINILINK 66 portfolio, from JIRA data.</li></ul></div>
+          <ul><li>Built Python tooling on the JIRA API to extract and report on Trouble Reports, and analysed them across the MINILINK 66 portfolio to find trends for the test team.</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="skills" aria-labelledby="skills-h">
+    <div class="head"><h2 id="skills-h">Skills</h2></div>
+    <div class="jobs compact">
+      <div class="job">
+        <div class="when">LLMs and RAG</div>
+        <div>Azure OpenAI, Claude API, tool calling, MCP servers, hybrid search (BM25 and embeddings), structured outputs, prompt caching, evals on labelled sets</div>
+      </div>
+      <div class="job">
+        <div class="when">Machine learning</div>
+        <div>scikit-learn, LightGBM, MLflow, time-series forecasting, walk-forward validation, pandas, NumPy</div>
+      </div>
+      <div class="job">
+        <div class="when">Data</div>
+        <div>Databricks (Spark, Delta Lake, Lakeflow, Unity Catalog), dbt, DuckDB, PostgreSQL, SQL</div>
+      </div>
+      <div class="job">
+        <div class="when">Backend and cloud</div>
+        <div>Python, FastAPI, C#/.NET 6, TypeScript, React, Azure (Functions, Blob Storage, Entra ID), Docker, GitHub Actions</div>
+      </div>
+      <div class="job">
+        <div class="when">Languages</div>
+        <div>English, Swedish (beginner, self-study)</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="education" aria-labelledby="edu-h">
+    <div class="head"><h2 id="edu-h">Education</h2></div>
+    <div class="jobs">
+      <div class="job">
+        <div class="when">2022 – 2024</div>
+        <div><h3>MSc Computer Science</h3><div class="org">Blekinge Institute of Technology (BTH)</div></div>
+      </div>
+      <div class="job">
+        <div class="when">2018 – 2022</div>
+        <div><h3>B.Tech Computer Science &amp; Engineering (dual degree)</h3><div class="org">JNTU, India and Blekinge Institute of Technology, Sweden</div></div>
       </div>
     </div>
   </section>
@@ -123,15 +167,16 @@
 <script>
 const GH = "https://github.com/AvanGogineni-Projects/";
 const P = [
- {n:"Bolagsvakt",k:"AUC 0.784 · 982k companies",v:"bolagsvakt",d:"Company-risk monitoring for Swedish small businesses. Weekly snapshots of 982,666 companies diffed into SCD2 history, 1.25M annual reports parsed from iXBRL, and an explainable risk score that beats the negative-equity rule (AUC 0.784 vs 0.609).",t:["Python","DuckDB","scikit-learn","Postgres","FastAPI","React"],a:"https://bolagsvakt.vercel.app",s:GH+"Bolagsvakt"},
- {n:"Tenderlens",k:"2.4M notices · 32 dbt tests",v:"tenderlens",d:"Public-procurement intelligence. A daily Databricks pipeline parses every EU tender notice from eForms XML into Delta tables, with expectations, a quarantine and a dbt gold layer, served by a read-only FastAPI and React site.",t:["Databricks","Spark","Delta Lake","dbt","Postgres","FastAPI"],a:"https://tenderlens-eosin.vercel.app",s:GH+"Tenderlens"},
- {n:"Busskoll",k:"beats SL's own forecast",v:"busskoll",d:"Live arrival predictions for Stockholm buses. A LightGBM model corrects SL's own forecast and grades every prediction against GPS-measured arrivals; the board at the top shows its current 21-day score.",t:["Python","LightGBM","GTFS-RT","FastAPI","React"],a:"https://busskoll-pearl.vercel.app",s:GH+"Busskoll"},
- {n:"Elvarsel",k:"15–42% lower MAE · 12 zones",v:"elvarsel",d:"Next-day electricity prices for all 12 Nordic bidding zones, with a calibrated 80% range, a point-in-time feature store and a daily retrain-and-forecast job. The curve at the top is today's live forecast.",t:["Python","LightGBM","FastAPI","Postgres","GitHub Actions"],a:"https://elvarsel.vercel.app",s:GH+"Elvarsel"},
- {n:"Platsjakt",k:"LLM job matching · ~$5/month",v:"platsjakt",d:"An AI job-application co-pilot. It ranks roles from the Arbetsförmedlingen API with an LLM scorer and drafts grounded resumes with a human review step. It flags gaps and never auto-submits.",t:["Python","Claude API","LaTeX"],a:"https://platsjakt.vercel.app",s:null},
- {n:"Signaljakt",k:"buying signals with evidence",v:"signaljakt",d:"Platsjakt's pipeline turned around for companies: it flags job ads that signal an ERP change, ranks the companies as leads and quotes each ad as evidence. Companies and people in the film are placeholders.",t:["Python","Claude API","Postgres"],a:null,s:null},
- {n:"Document-search assistant",k:"client project · NDA",f:["query","*agent","retrieve · clarify · ticket","grounded answer"],d:"A support assistant that answers from a client's own knowledge base: one tool-calling agent that retrieves, asks clarifying questions and raises tickets. Shown at architecture level only.",t:["Azure OpenAI","LangGraph","Azure AI Search","Pinecone"],a:null,s:null}
+ {n:"Platsjakt",k:"LLM job matching · ~$5/month",v:"platsjakt",d:"A job-search co-pilot. Claude Haiku scores Swedish job ads against your profile, a rule-based check says if you are eligible, and Claude Sonnet tailors a truthful CV. It points out gaps, never makes up skills, and you always submit yourself.",t:["Python","Claude API","React","Supabase","GitHub Actions"],a:"https://platsjakt.vercel.app",s:null},
+ {n:"IT support assistant",k:"client project",f:["question","access rules","hybrid search","*one LLM call","answer · follow-up · ticket draft"],d:"Answers a client's staff from their own helpdesk articles, in Teams and on the web. If the question is unclear it asks a follow-up. If the articles have no answer it drafts a ticket. Built with our CTO, who designed the architecture.",t:["Python","FastAPI","Azure OpenAI","React"],a:null,s:null,m:"client work, code not public"},
+ {n:"Signaljakt",k:"buying signals with evidence",v:"signaljakt",d:"Platsjakt's pipeline turned around for an ERP consultancy. It finds job ads and EU tenders that hint at an ERP change, ranks the companies as leads and quotes the ad behind each one. Companies and people in the film are placeholders.",t:["Python","Claude API","Postgres"],a:null,s:null,m:"private repo"},
+ {n:"elpris-forecast-mcp",k:"MAE 0.31 vs 0.42 SEK/kWh naive",f:["prices + weather","LightGBM","MLflow registry","*MCP server","Claude"],d:"Lets Claude call my electricity price model for Sweden's four price areas. Every answer includes the model version and how accurate it was in backtests, so the assistant can say how much to trust it.",t:["Python","MCP","LightGBM","MLflow"],a:null,s:null,m:"private repo"},
+ {n:"Bolagsvakt",k:"AUC 0.784 vs 0.609 baseline",v:"bolagsvakt",d:"Warns you when a Swedish customer or supplier is heading for trouble. It tracks changes for 982,666 companies from Bolagsverket's weekly files, reads 1.25M annual reports, and gives a risk score you can explain. The baseline is a simple negative-equity rule.",t:["Python","DuckDB","scikit-learn","Postgres","FastAPI","React"],a:"https://bolagsvakt.vercel.app",s:GH+"Bolagsvakt"},
+ {n:"Tenderlens",k:"2.4M notices · 32 dbt tests",v:"tenderlens",d:"Shows who buys what from whom in EU public procurement. A daily Databricks job parses the tender notices into Delta tables, sets bad rows aside, and dbt builds the final tables. The whole setup is defined in an asset bundle with dev and prod targets.",t:["Databricks","Spark","Delta Lake","dbt","Postgres","FastAPI"],a:"https://tenderlens-eosin.vercel.app",s:GH+"Tenderlens"},
+ {n:"Busskoll",k:"beats SL's own forecast",v:"busskoll",d:"Live arrival times for Stockholm buses. A LightGBM model corrects SL's own forecast, and every prediction is graded against when the bus really arrived by GPS. The board at the top shows its score for the last 21 days.",t:["Python","LightGBM","GTFS-RT","FastAPI","React"],a:"https://busskoll-pearl.vercel.app",s:GH+"Busskoll"},
+ {n:"Elvarsel",k:"15–42% lower MAE · 12 zones",v:"elvarsel",d:"Next-day electricity prices for all 12 Nordic price zones, with an 80% range. It retrains and forecasts every day, and was tested over 52 weeks against simply repeating yesterday's price. The curve at the top is its latest forecast.",t:["Python","LightGBM","FastAPI","Postgres","GitHub Actions"],a:"https://elvarsel.vercel.app",s:GH+"Elvarsel"}
 ];
 </script>
-<script src="app.js?v=2"></script>
+<script src="app.js?v=3"></script>
 </body>
 </html>

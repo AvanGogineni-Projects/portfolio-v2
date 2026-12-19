@@ -1,5 +1,5 @@
 // Shared by every page variant. Each page defines `P` (its project list) before loading this file.
-// Project fields: n name, k key fact, d description, t tags, a live app, s source, v film name in media/, f flow (no film)
+// Project fields: n name, k key fact, d description, t tags, a live app, s source, v film name in media/, f flow (no film), m note shown when there are no links
 const BASE = document.currentScript.src; // resolve data/ and media/ relative to this file, so pages in subfolders work
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
@@ -8,9 +8,9 @@ const canHover = matchMedia('(hover: hover)').matches;
 
 // ---- project film cards ----
 const cards = $('idx');
-P.forEach((p, i) => {
+P.forEach((p, i) => { // first card is full width; so is the last one when it would sit alone in its row
   const el = document.createElement('article');
-  el.className = 'card' + (i === 0 ? ' feature' : '');
+  el.className = 'card' + (i === 0 || (i === P.length - 1 && P.length % 2 === 0) ? ' feature' : '');
   const links = [p.a && `<a href="${p.a}" target="_blank" rel="noopener">live app ↗</a>`,
                  p.s && `<a href="${p.s}" target="_blank" rel="noopener">source ↗</a>`].filter(Boolean).join('');
   const media = p.v
@@ -24,7 +24,7 @@ P.forEach((p, i) => {
       <div class="title"><h3>${esc(p.n)}</h3><span class="lead" aria-hidden="true"></span><span class="kpi">${esc(p.k)}</span></div>
       <p>${esc(p.d)}</p>
       <div class="tags">${p.t.map(x => `<span>${esc(x)}</span>`).join('')}</div>
-      <div class="links">${links || '<span class="muted">details under NDA</span>'}</div>
+      <div class="links">${links || `<span class="muted">${esc(p.m)}</span>`}</div>
     </div>`;
   cards.appendChild(el);
   if (p.v) wireFilm(el.querySelector('.film'));
@@ -98,7 +98,7 @@ fetch(new URL('data/live.json', BASE), {cache: 'no-cache'}).then(r => r.ok ? r.j
     if (e.series && e.series.length > 1) $('c-elv').innerHTML = drawChart(e.series);
   }
   if (s.tenderlens) setVal('v-ten', nf.format(s.tenderlens.expiring_12m));
-  if (s.bolagsvakt) $('m-bol').textContent = `registry snapshot ${day(s.bolagsvakt.registry_snapshot)} · weekly`;
+  if (s.bolagsvakt) $('m-bol').textContent = `registry snapshot ${day(s.bolagsvakt.registry_snapshot)}`;
   $('updated').textContent = `updated ${ago(j.generated_at)}`;
 }).catch(() => {
   ['v-bus', 'v-elv', 'v-ten'].forEach(id => setVal(id, '—'));
