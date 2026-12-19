@@ -1,7 +1,7 @@
-"""Fetch the live numbers shown on the portfolio's "Running now" board.
+"""Fetch the live numbers shown in the portfolio's project list.
 
 Writes data/live.json. If one source fails, its previous reading is kept
-(with its old timestamp), so a flaky API never blanks the board.
+(with its old timestamp), so a flaky API never blanks a figure.
 Standard library only, so the GitHub Action needs no install step.
 """
 
@@ -46,7 +46,7 @@ def summarise_elvarsel(d):
         "high": round(max(p["high"] for p in pts), 1),
         "hours": len(pts),
         "as_of": d["as_of"],
-        # hourly [time, price, low, high] for the board's forecast chart
+        # hourly [time, price, low, high] for the forecast chart
         "series": [[p["time"], round(p["price_eur_mwh"], 1), round(p["low"], 1), round(p["high"], 1)] for p in pts],
     }
 

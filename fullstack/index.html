@@ -5,90 +5,49 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Avan Gogineni · Full-Stack Software Engineer</title>
 <meta name="description" content="Avan Gogineni, full-stack software engineer in Stockholm: React and TypeScript front ends, FastAPI and .NET APIs, Postgres, tested in CI. Live readings and demo films from his running projects.">
-<link rel="icon" href="../favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="../favicon.svg?v=3" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="../style.css?v=8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../style.css?v=10">
 </head>
 <body>
-<div class="top">
-  <div class="wrap">
-    <nav aria-label="Main">
-      <a class="me" href="#top"><img src="../favicon.svg?v=2" alt="">Avan Gogineni</a>
-      <ul>
-        <li><a href="#work">Work</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#contact">Contact</a></li>
-        <li><button class="theme" id="theme" type="button" aria-label="Toggle colour theme">◐ theme</button></li>
-      </ul>
-    </nav>
-
-    <div class="hero" id="top">
-      <header class="intro">
-        <h1><b>Avan Gogineni</b> is a full-stack software engineer building <b class="hl">React front ends, FastAPI and .NET APIs</b> at <b>Beta Bridge</b> in Stockholm, previously at <b>Ericsson</b>.</h1>
-        <div class="actions">
-          <a class="btn primary" href="../cv/Avan_Gogineni_Resume_S.pdf" target="_blank" rel="noopener">Download CV ↓</a>
-          <span class="cvs">also as <a href="../cv/Avan_Gogineni_Resume_AI.pdf" target="_blank" rel="noopener">AI</a>·<a href="../cv/Avan_Gogineni_Resume_DE.pdf" target="_blank" rel="noopener">data</a></span>
-          <a class="btn" href="https://linkedin.com/in/avangogineni" target="_blank" rel="noopener">LinkedIn ↗</a>
-          <a class="btn" href="https://github.com/AvanGogineni-Projects" target="_blank" rel="noopener">GitHub ↗</a>
-        </div>
-        <div class="facts">
-          <span>React · TypeScript · Python/FastAPI · .NET 6 · Postgres · Azure · GitHub Actions</span>
-          <span>MSc Computer Science, BTH, 2022–2024</span>
-          <span>English · Swedish (beginner)</span>
-        </div>
-      </header>
-
-      <aside class="board" aria-labelledby="live-h">
-        <div class="bh">
-          <h2 id="live-h"><span class="dot" aria-hidden="true"></span>Running now</h2>
-          <small id="updated">loading live readings…</small>
-        </div>
-        <a class="row" href="https://elvarsel.vercel.app" target="_blank" rel="noopener">
-          <span class="sys">Elvarsel ↗</span>
-          <span class="what" id="w-elv">Next-day electricity price forecast, SE3</span>
-          <span class="val wait" id="v-elv">…</span>
-          <span class="chart" id="c-elv"></span>
-          <span class="meta" id="m-elv">12 Nordic zones · retrained daily</span>
-        </a>
-        <a class="row" href="https://busskoll-pearl.vercel.app" target="_blank" rel="noopener">
-          <span class="sys">Busskoll ↗</span>
-          <span class="what">Bus-arrival error vs SL's own forecast, last 21 days</span>
-          <span class="val wait" id="v-bus">…</span>
-          <span class="meta" id="m-bus">LightGBM · reads SL's feed every 90 s</span>
-        </a>
-        <a class="row" href="https://tenderlens-eosin.vercel.app" target="_blank" rel="noopener">
-          <span class="sys">Tenderlens ↗</span>
-          <span class="what">Swedish public contracts ending in the next 12 months</span>
-          <span class="val wait" id="v-ten">…</span>
-          <span class="meta" id="m-ten">Databricks + dbt · daily</span>
-        </a>
-        <a class="row" href="https://bolagsvakt.vercel.app" target="_blank" rel="noopener">
-          <span class="sys">Bolagsvakt ↗</span>
-          <span class="what">Swedish companies tracked for risk changes</span>
-          <span class="val">982,666</span>
-          <span class="meta" id="m-bol">change history from Bolagsverket files</span>
-        </a>
-        <div class="note" id="live-err" hidden>Live readings could not load right now. Each row still links to its running app.</div>
-      </aside>
+<header class="wrap" id="top">
+  <nav aria-label="Main">
+    <a class="me" href="#top">Avan Gogineni</a>
+    <ul>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><button class="theme" id="theme" type="button" aria-label="Toggle colour theme">◐</button></li>
+    </ul>
+  </nav>
+  <div class="hero">
+    <h1>I build web products end to end.</h1>
+    <p class="sub">I'm Avan, a full-stack software engineer in Stockholm, working with React, FastAPI and .NET at Beta Bridge. Before that, Ericsson.</p>
+    <div class="actions">
+      <a class="btn" href="../cv/Avan_Gogineni_Resume_S.pdf" target="_blank" rel="noopener">Download CV</a>
+      <a href="https://linkedin.com/in/avangogineni" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/AvanGogineni-Projects" target="_blank" rel="noopener">GitHub</a>
+      <span class="cvs">CV for other roles: <a href="../cv/Avan_Gogineni_Resume_AI.pdf" target="_blank" rel="noopener">AI</a> or <a href="../cv/Avan_Gogineni_Resume_DE.pdf" target="_blank" rel="noopener">data</a></span>
     </div>
   </div>
-</div>
+</header>
 
 <main class="wrap">
-  <section class="block" id="work" aria-labelledby="work-h">
-    <div class="head"><h2 id="work-h">Selected work</h2><small>hover or tap a film to play</small></div>
-    <div class="cards" id="idx"></div>
+  <section id="work" aria-label="Work">
+    <div class="posters" id="posters"></div>
+    <div class="more" id="more"></div>
+    <p class="live" id="updated"></p>
   </section>
 
-  <section class="block" id="experience" aria-labelledby="exp-h">
-    <div class="head"><h2 id="exp-h">Experience</h2><small>since 2024</small></div>
+  <section class="block" id="experience">
+    <h2>Experience</h2>
     <div class="jobs">
       <div class="job">
-        <div class="when">Feb 2025 – now</div>
-        <div><h3>Machine Learning Engineer &amp; Developer</h3><div class="org">Beta Bridge Ventures AB · Stockholm</div>
+        <div><h3>Machine Learning Engineer &amp; Developer</h3><div class="org">Beta Bridge Ventures AB · Stockholm</div><div class="when">Feb 2025 – now</div></div>
+        <div>
           <ul>
             <li>Built an IT support assistant for a client together with our CTO, who designed the architecture: a Microsoft Teams app and a React/TypeScript web app in <b>three languages</b>, on a FastAPI back end with Azure OpenAI.</li>
             <li>Replaced a slow agentic search loop with search first, then answer. Most answers now take <b>one LLM call</b>.</li>
@@ -98,73 +57,55 @@
           </ul></div>
       </div>
       <div class="job">
-        <div class="when">Jun 2024 – Jan 2025</div>
-        <div><h3>Summer Internship, R&amp;D</h3><div class="org">Ericsson AB · Lund</div>
+        <div><h3>Summer Internship, R&amp;D</h3><div class="org">Ericsson AB · Lund</div><div class="when">Jun 2024 – Jan 2025</div></div>
+        <div>
           <ul>
             <li>Rewrote a ~1,900-line Tcl/Tk FPGA build script as a Python library that runs the build flow end to end. Later projects reused it as their base.</li>
             <li>Built a real-time frequency-domain visualiser and a Streamlit app that automated Excel data handling.</li>
           </ul></div>
       </div>
       <div class="job">
-        <div class="when">Jan – Jun 2024</div>
-        <div><h3>Master Thesis Intern</h3><div class="org">Ericsson AB, Microwave Test · Göteborg</div>
+        <div><h3>Master Thesis Intern</h3><div class="org">Ericsson AB, Microwave Test · Göteborg</div><div class="when">Jan – Jun 2024</div></div>
+        <div>
           <ul><li>Built Python tooling on the JIRA API to extract and report on Trouble Reports, and analysed them across the MINILINK 66 portfolio to find trends for the test team.</li></ul></div>
       </div>
     </div>
   </section>
 
-  <section class="block" id="skills" aria-labelledby="skills-h">
-    <div class="head"><h2 id="skills-h">Skills</h2></div>
-    <div class="jobs compact">
-      <div class="job">
-        <div class="when">Front end</div>
-        <div>React, TypeScript, JavaScript, HTML/CSS</div>
-      </div>
-      <div class="job">
-        <div class="when">Backend</div>
-        <div>Python, FastAPI, C#, .NET 6, REST APIs, PostgreSQL</div>
-      </div>
-      <div class="job">
-        <div class="when">Cloud and DevOps</div>
-        <div>Azure (Functions, Blob Storage, Entra ID, Cognitive Search), Azure DevOps, Vercel, Supabase, Docker, GitHub Actions, Git, Linux</div>
-      </div>
-      <div class="job">
-        <div class="when">Data</div>
-        <div>Databricks (Spark, Delta Lake, Lakeflow, Unity Catalog), dbt, DuckDB, PostgreSQL, SQL</div>
-      </div>
-      <div class="job">
-        <div class="when">AI</div>
-        <div>Azure OpenAI, Claude API, MCP servers, scikit-learn, pandas</div>
-      </div>
-      <div class="job">
-        <div class="when">Languages</div>
-        <div>English, Swedish (beginner, self-study)</div>
-      </div>
+  <section class="block" id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div><h3>Front end</h3><p>React, TypeScript, JavaScript, HTML/CSS</p></div>
+      <div><h3>Backend</h3><p>Python, FastAPI, C#, .NET 6, REST APIs, PostgreSQL</p></div>
+      <div><h3>Cloud and DevOps</h3><p>Azure (Functions, Blob Storage, Entra ID, Cognitive Search), Azure DevOps, Vercel, Supabase, Docker, GitHub Actions, Git, Linux</p></div>
+      <div><h3>Data</h3><p>Databricks (Spark, Delta Lake, Lakeflow, Unity Catalog), dbt, DuckDB, PostgreSQL, SQL</p></div>
+      <div><h3>AI</h3><p>Azure OpenAI, Claude API, MCP servers, scikit-learn, pandas</p></div>
+      <div><h3>Languages</h3><p>English, Swedish (beginner, self-study)</p></div>
     </div>
   </section>
 
-  <section class="block" id="education" aria-labelledby="edu-h">
-    <div class="head"><h2 id="edu-h">Education</h2></div>
+  <section class="block" id="education">
+    <h2>Education</h2>
     <div class="jobs">
       <div class="job">
-        <div class="when">2022 – 2024</div>
-        <div><h3>MSc Computer Science</h3><div class="org">Blekinge Institute of Technology (BTH)</div></div>
+        <div><h3>MSc Computer Science</h3><div class="org">Blekinge Institute of Technology (BTH)</div></div><div class="when">2022 – 2024</div></div>
+        <div>
       </div>
       <div class="job">
-        <div class="when">2018 – 2022</div>
-        <div><h3>B.Tech Computer Science &amp; Engineering (dual degree)</h3><div class="org">JNTU, India and Blekinge Institute of Technology, Sweden</div></div>
+        <div><h3>B.Tech Computer Science &amp; Engineering (dual degree)</h3><div class="org">JNTU, India and Blekinge Institute of Technology, Sweden</div></div><div class="when">2018 – 2022</div></div>
+        <div>
       </div>
     </div>
   </section>
 </main>
 
-<footer class="band" id="contact">
+<footer class="contact" id="contact">
   <div class="wrap">
-    <p class="say">Shipping a web product?<br>Let's talk.</p>
+    <h2>Let's talk.</h2>
     <button class="mail" type="button" data-copy="avangogineni21@gmail.com" title="Copy email address">avangogineni21@gmail.com</button>
     <div class="meta">
-      <span>Open to full-stack, backend and software engineering roles · Stockholm or remote</span>
-      <span><a href="https://linkedin.com/in/avangogineni" target="_blank" rel="noopener">LinkedIn ↗</a> · <a href="https://github.com/AvanGogineni-Projects" target="_blank" rel="noopener">GitHub ↗</a></span>
+      <span>Open to full-stack, backend and software engineering roles, Stockholm or remote. English, and beginner Swedish.</span>
+      <span><a href="https://linkedin.com/in/avangogineni" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/AvanGogineni-Projects" target="_blank" rel="noopener">GitHub</a></span>
     </div>
   </div>
 </footer>
@@ -172,16 +113,16 @@
 <script>
 const GH = "https://github.com/AvanGogineni-Projects/";
 const P = [
- {n:"Bolagsvakt",k:"multi-tenant · search 370 ms → 3 ms",v:"bolagsvakt",d:"Warns you when a Swedish customer or supplier is heading for trouble. Each customer sees only their own watchlists, enforced by both the API and Postgres row-level security. About 1M rows are published in one transaction, and search went from 370 ms to 3 ms.",t:["React","TypeScript","FastAPI","Postgres","Supabase","Vercel"],a:"https://bolagsvakt.vercel.app",s:GH+"Bolagsvakt"},
- {n:"IT support assistant",k:"client project",f:["Teams + React","*FastAPI","search + one LLM call","answer · follow-up · ticket draft"],d:"Answers a client's staff from their own helpdesk articles, in Teams and on the web, with Microsoft sign-in. If the articles have no answer it drafts a ticket. Built with our CTO, who designed the architecture.",t:["React","TypeScript","FastAPI","Azure OpenAI","Azure App Service"],a:null,s:null,m:"client work, code not public"},
- {n:"Busskoll",k:"live API inside a 30k-call quota",v:"busskoll",d:"A live map of Stockholm buses with better arrival times than SL's own. The FastAPI service stays inside SL's limit of 30k calls a month by refreshing at most every 90 seconds and caching on the CDN. The board at the top shows its current score.",t:["React","TypeScript","FastAPI","Vercel","GTFS-RT"],a:"https://busskoll-pearl.vercel.app",s:GH+"Busskoll"},
- {n:"Elvarsel",k:"ruff + pytest in CI · daily job",v:"elvarsel",d:"Next-day electricity prices for 12 Nordic price zones: a FastAPI service, a React/TypeScript dashboard and Postgres. Every pull request is linted and tested, and a scheduled GitHub Action fetches data, retrains and forecasts each day.",t:["React","TypeScript","FastAPI","Postgres","GitHub Actions","pytest"],a:"https://elvarsel.vercel.app",s:GH+"Elvarsel"},
- {n:"Tenderlens",k:"read-only API · CDN-cached",v:"tenderlens",d:"Shows who buys what from whom in EU public procurement. A React/TypeScript site on a FastAPI service that can only read from Postgres, updated daily from a Databricks pipeline over 2.4M tender notices.",t:["React","TypeScript","FastAPI","Postgres","Databricks"],a:"https://tenderlens-eosin.vercel.app",s:GH+"Tenderlens"},
- {n:"Platsjakt",k:"LLM-assisted app · ~$5/month",v:"platsjakt",d:"A multi-user job-search co-pilot. It ranks Swedish job ads, checks if you are eligible and tailors a truthful CV as a PDF. The browser never holds secrets: serverless functions check the session and start the jobs. You always submit yourself.",t:["React","TypeScript","Python","Supabase","Claude API"],a:"https://platsjakt.vercel.app",s:null},
- {n:"Signaljakt",k:"same pipeline, second product",v:"signaljakt",d:"Platsjakt's pipeline reused for an ERP consultancy. It finds job ads and EU tenders that hint at an ERP change, ranks the companies as leads and quotes the ad behind each one. Companies and people in the film are placeholders.",t:["Python","Claude API","Postgres"],a:null,s:null,m:"private repo"},
- {n:"elpris-forecast-mcp",k:"ML model as tools for Claude",f:["prices + weather","LightGBM","MLflow registry","*MCP server","Claude"],d:"A Python server that lets Claude call my electricity price model for Sweden's four price areas. Every answer includes the model version and its backtest accuracy. Training and serving share the same feature code, tested in CI.",t:["Python","MCP","MLflow","pytest"],a:null,s:null,m:"private repo"}
+ {n:"Bolagsvakt",x:"Warns you when a Swedish customer or supplier is heading for trouble.",b:"982,666",l:"Swedish companies tracked",c:"coral",v:"bolagsvakt",d:"Warns you when a Swedish customer or supplier is heading for trouble. Each customer sees only their own watchlists, enforced by both the API and Postgres row-level security. About 1M rows are published in one transaction, and search went from 370 ms to 3 ms.",t:["React","TypeScript","FastAPI","Postgres","Supabase","Vercel"],a:"https://bolagsvakt.vercel.app",s:GH+"Bolagsvakt"},
+ {n:"IT support assistant",x:"Answers a client's staff from their own helpdesk articles, in Teams and on the web.",b:"~300",l:"helpdesk articles, in three languages",c:"blue",f:["Teams app or React web app","FastAPI checks who is asking","Search the articles they may see","One LLM call","Answer, follow-up question or ticket draft"],d:"Answers a client's staff from their own helpdesk articles, in Teams and on the web, with Microsoft sign-in. If the articles have no answer it drafts a ticket. Built with our CTO, who designed the architecture.",t:["React","TypeScript","FastAPI","Azure OpenAI","Azure App Service"],a:null,s:null,m:"Client work, code not public"},
+ {n:"Platsjakt",x:"Finds Swedish jobs that fit you, checks if you are eligible and tailors a truthful CV.",b:"~$5",l:"a month to run",c:"green",v:"platsjakt",d:"A multi-user job-search co-pilot. It ranks Swedish job ads, checks if you are eligible and tailors a truthful CV as a PDF. The browser never holds secrets: serverless functions check the session and start the jobs. You always submit yourself.",t:["React","TypeScript","Python","Supabase","Claude API"],a:"https://platsjakt.vercel.app",s:null},
+ {n:"Busskoll",x:"Live arrival times for Stockholm buses, graded against when each bus really came.",b:"23%",l:"less error than SL's own arrival times in a 21-day test",c:"yellow",live:"busskoll",v:"busskoll",d:"A live map of Stockholm buses with better arrival times than SL's own. The FastAPI service stays inside SL's limit of 30k calls a month by refreshing at most every 90 seconds and caching on the CDN.",t:["React","TypeScript","FastAPI","Vercel","GTFS-RT"],a:"https://busskoll-pearl.vercel.app",s:GH+"Busskoll"},
+ {n:"Elvarsel",x:"Forecasts tomorrow's electricity price in 12 Nordic price zones.",b:"15–42%",l:"lower error than repeating yesterday's price",c:"plum",live:"elvarsel",v:"elvarsel",d:"Next-day electricity prices for 12 Nordic price zones: a FastAPI service, a React/TypeScript dashboard and Postgres. Every pull request is linted and tested, and a scheduled GitHub Action fetches data, retrains and forecasts each day.",t:["React","TypeScript","FastAPI","Postgres","GitHub Actions","pytest"],a:"https://elvarsel.vercel.app",s:GH+"Elvarsel"},
+ {n:"Tenderlens",x:"Shows who buys what from whom in EU public procurement.",b:"2.4M",l:"EU tender notices",c:"lime",live:"tenderlens",v:"tenderlens",d:"Shows who buys what from whom in EU public procurement. A React/TypeScript site on a FastAPI service that can only read from Postgres, updated daily from a Databricks pipeline over 2.4M tender notices.",t:["React","TypeScript","FastAPI","Postgres","Databricks"],a:"https://tenderlens-eosin.vercel.app",s:GH+"Tenderlens"},
+ {n:"Signaljakt",x:"Finds companies about to change business system, from public job ads and tenders.",b:"Every lead",l:"quotes the ad behind it",v:"signaljakt",d:"Platsjakt's pipeline reused for an ERP consultancy. It finds job ads and EU tenders that hint at an ERP change, ranks the companies as leads and quotes the ad behind each one. Companies and people in the film are placeholders.",t:["Python","Claude API","Postgres"],a:null,s:null,m:"Private repo"},
+ {n:"elpris-forecast-mcp",x:"Lets Claude ask my electricity price model, and shows how far to trust it.",b:"0.31",l:"SEK/kWh average error, against 0.42 for a simple guess",f:["Electricity prices and weather forecasts","LightGBM model","MLflow model registry","MCP server","Claude"],d:"A Python server that lets Claude call my electricity price model for Sweden's four price areas. Every answer includes the model version and its backtest accuracy. Training and serving share the same feature code, tested in CI.",t:["Python","MCP","MLflow","pytest"],a:null,s:null,m:"Private repo"}
 ];
 </script>
-<script src="../app.js?v=3"></script>
+<script src="../app.js?v=5"></script>
 </body>
 </html>
