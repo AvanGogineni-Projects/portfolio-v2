@@ -1,10 +1,11 @@
 /* Layout: plain hero, then project posters (wide, half + half, repeated), a list of the other projects, experience, skills, contact.
-   The page itself is black on white; colour belongs to the projects. Poster colours stay the same in both themes. */
+   The page itself is black on white; colour belongs to the projects, and --accent only to the CV button. Poster colours stay the same in both themes. */
 :root{
   --bg:#FFFFFF; --ink:#141414; --muted:#5C5C5C; --line:#DEDEDE;
   --green:#0E3B2D; --on-green:#E9F5EE; --blue:#CFDDFF; --on-blue:#14224F;
   --coral:#FFC5B3; --on-coral:#43160A; --yellow:#FFCB45; --on-yellow:#2B1D00;
   --lime:#CDE98F; --on-lime:#1D2B07; --plum:#431A36; --on-plum:#FBE7F2;
+  --accent:#FF5C28; --on-accent:#141414;
   --f:"Schibsted Grotesk","Helvetica Neue",Arial,sans-serif;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121212; --ink:#F3F3F3; --muted:#A8A8A8; --line:#333; color-scheme:dark}}
@@ -33,7 +34,7 @@ nav ul a{text-decoration:none} nav ul a:hover{text-decoration:underline}
 .hero h1{font-weight:700;font-size:clamp(42px,7.4vw,108px);line-height:.98;letter-spacing:-.04em;text-wrap:balance}
 .hero .sub{font-size:clamp(18px,1.7vw,23px);line-height:1.45;color:var(--muted);max-width:44ch;margin-top:clamp(20px,2.4vw,32px)}
 .actions{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;margin-top:28px;font-size:17px}
-.btn{display:inline-block;padding:13px 22px;border-radius:999px;background:var(--ink);color:var(--bg);font-weight:700;text-decoration:none}
+.btn{display:inline-block;padding:13px 22px;border-radius:999px;background:var(--accent);color:var(--on-accent);font-weight:700;text-decoration:none}
 .btn:hover{text-decoration:underline}
 .cvs{color:var(--muted);font-size:16px}
 
